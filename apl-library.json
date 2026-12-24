@@ -1,0 +1,20 @@
+{
+  "name": "address_templeter",
+  "package": "address-templeter",
+  "version": "1.0.0",
+  "title": "مكتبة address_templeter للغة APL",
+  "description": "مكتبة address_templeter للغة APL. كلمات عربية للغة APL تلف حزمة address_templeter.",
+  "entry": "address_templeter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "address-templeter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "address_templeter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-address_templeter"
+}
