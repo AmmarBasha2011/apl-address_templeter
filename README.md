@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة address_templeter للغة APL
 
 مكتبة address_templeter للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `address_templeter`.
